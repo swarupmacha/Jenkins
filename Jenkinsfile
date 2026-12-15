@@ -4,12 +4,16 @@ pipeline {
                 label 'ROBOSHOP'
         }
     }
+    environment {
+        COURSE = "JENKIS"
+    }
     stages{
         stage ('Build'){
             steps{
                 script {
                     sh """
                         echo "building"
+                        echo $COURSE
                     """
                 }
             }
