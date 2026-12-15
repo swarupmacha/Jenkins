@@ -3,17 +3,29 @@ pipeline {
     stages{
         stage ('Build'){
             steps{
-                echo "building"
+                script {
+                    sh """
+                        echo "building"
+                    """
+                }
             }
         }
         stage ('testing'){
             steps{
-                echo "testing"
+                 script {
+                    sh """
+                        echo "tetsing"
+                    """
+                }
             }
         }
         stage ('deploy'){
             steps{
-                echo "deployed already"
+                script {
+                    sh """
+                        echo "deploying"
+                    """
+                }
             }
         }
     }
