@@ -37,5 +37,11 @@ pipeline {
         always{
             echo 'I will always say hello again'
         }
+        success{
+            echo 'Build is success'
+        }
+        failure {
+            echo " build was failed"
+        }
     }
 }
